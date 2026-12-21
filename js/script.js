@@ -146,17 +146,36 @@ nav.querySelectorAll("a").forEach((link) => {
 });
 
 const navLinks = [...document.querySelectorAll(".nav a")];
-const sections = navLinks
-  .map((link) => document.querySelector(link.getAttribute("href")))
-  .filter(Boolean);
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      navLinks.forEach((link) => link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`));
-    }
+function setActiveNav(hash) {
+  navLinks.forEach((link) => {
+    link.classList.toggle("active", link.getAttribute("href") === hash);
   });
-}, { rootMargin: "-35% 0px -55%", threshold: 0 });
-sections.forEach((section) => observer.observe(section));
+}
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => setActiveNav(link.getAttribute("href")));
+});
+
+function updateActiveNav() {
+  const scrollPosition = window.scrollY + 180;
+  const sections = [
+    ["#inicio", document.querySelector("#inicio")],
+    ["#setup", document.querySelector("#setup")],
+    ["#achadinhos", document.querySelector("#achadinhos")],
+    ["#wishlist", document.querySelector("#wishlist")]
+  ];
+
+  let activeHash = "#inicio";
+  sections.forEach(([hash, section]) => {
+    if (section && section.offsetTop <= scrollPosition) activeHash = hash;
+  });
+
+  setActiveNav(activeHash);
+}
+
+window.addEventListener("scroll", updateActiveNav, { passive: true });
+window.addEventListener("load", updateActiveNav);
+updateActiveNav();
 
 init();
