@@ -3,17 +3,18 @@ const categoryIcons = {
   Teclados: '<svg viewBox="0 0 32 32"><rect x="2" y="7" width="28" height="18" rx="2"/><path d="M6 12h2m3 0h2m3 0h2m3 0h2m3 0h2M6 16h2m3 0h2m3 0h2m3 0h2m3 0h2M8 21h16"/></svg>',
   Mouses: '<svg viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="24" rx="7"/><path d="M16 3v8m-7 3h14"/></svg>',
   Áudio: '<svg viewBox="0 0 32 32"><path d="M5 18v-2a11 11 0 0 1 22 0v2"/><rect x="3" y="16" width="6" height="10" rx="3"/><rect x="23" y="16" width="6" height="10" rx="3"/><path d="M20 25c-1 3-4 4-7 4"/></svg>',
-  Suportes: '<svg viewBox="0 0 32 32"><path d="M4 25h24M8 25V13l8-5 8 5v12M12 25v-8h8v8"/><path d="M9 13h14"/></svg>',
+  Suportes: '<svg viewBox="0 0 32 32"><path d="M5 8.5h10a2 2 0 0 1 2 2v6.5H7v-6.5a2 2 0 0 1-2-2ZM5 8.5a3 3 0 1 1 3-3h4a3 3 0 1 1 3 3M5 17a3 3 0 1 0 3 3h4a3 3 0 1 0 3-3M17 12h8a3 3 0 0 1 0 6h-8M23 18v8M23 26h7M23 26h-7"/></svg>',
   Iluminação: '<svg viewBox="0 0 32 32"><path d="M11 26h10M13 29h6M16 3a9 9 0 0 0-5 16v4h10v-4a9 9 0 0 0-5-16Z"/></svg>',
-  Organização: '<svg viewBox="0 0 32 32"><path d="M16 29V10M8 16c0-4 3-7 8-7 5 0 8 3 8 7M6 21c0-3 2-5 5-5m10 0c3 0 5 2 5 5"/><path d="M16 10c-4-2-5-5-4-8 4 1 6 4 4 8Zm0 0c4-2 5-5 4-8-4 1-6 4-4 8Z"/></svg>',
-  Gamer: '<svg viewBox="0 0 32 32"><path d="M8 10h16l4 12-5 4-4-5h-6l-4 5-5-4 4-12Z"/><path d="M10 15v6m-3-3h6m9-2h.01m3 3h.01"/></svg>',
+  Organização: '<svg viewBox="0 0 32 32" stroke-width="1.6"><rect x="3" y="4" width="26" height="8" rx="1"/><path d="M7 12v16h18V12M12 16h8v4h-8Z"/></svg>',
+  Gamer: '<svg viewBox="0 0 32 32" stroke-width="1.6"><path d="M8.5 5.5c-3 0-5 3-5.8 7.5L2 21c-.5 3 1.2 5.5 4 5.5 2.5 0 4-2 5.5-4.5h9C22 25 23.5 26.5 26 26.5c2.8 0 4.5-2.5 4-5.5l-.7-8c-.8-4.5-2.8-7.5-5.8-7.5-2.5 0-4 1-5.5 2.5h-4c-1.5-1.5-3-2.5-5.5-2.5Z"/><path d="M9 11v6M6 14h6"/><circle cx="21" cy="13" r="1"/><circle cx="25" cy="13" r="1"/><circle cx="23" cy="10" r="1"/><circle cx="23" cy="16" r="1"/><circle cx="12" cy="19" r="2.5"/><circle cx="21" cy="19" r="2.5"/></svg>',
   "Criação de conteúdo": '<svg viewBox="0 0 32 32"><rect x="3" y="8" width="26" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M22 8l2-4h4l-2 4"/></svg>',
   Mesas: '<svg viewBox="0 0 32 32"><path d="M3 9h26v5H3zm3 5v14m20-14v14M10 14h12"/></svg>',
   Energia: '<svg viewBox="0 0 32 32"><path d="m18 2-10 16h8l-2 12 10-17h-8z"/></svg>',
-  Periféricos: '<svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="17" rx="2"/><path d="M11 27h10M16 23v4M7 10h18"/></svg>',
-  Adesivos: '<svg viewBox="0 0 32 32"><path d="m7 3 18 3 3 18-14 5L3 16Z"/><path d="m8 9 9 2 2 9-8 3-5-5Z"/></svg>',
+  Periféricos: '<svg viewBox="0 0 32 32" stroke-width="1"><rect x="3" y="3" width="12" height="19" rx="1"/><rect x="7" y="7" width="4" height="3"/><rect x="7" y="13" width="4" height="3"/><rect x="7" y="18" width="4" height="2"/><rect x="7" y="22" width="4" height="4" rx="1"/><rect x="22" y="6" width="5" height="7" rx="1"/><rect x="23" y="3" width="3" height="4"/><path d="M24.5 13v11a5 5 0 0 1-5 5h-7a5 5 0 0 1-5-5v-2"/></svg>',
+  Adesivos: '<svg viewBox="0 0 32 32"><path d="M8 3h16a5 5 0 0 1 5 5v12c0 2-1 4-3 6l-4 3H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5Z"/><path d="M17 29v-3c0-5 4-9 9-9h3"/></svg>',
   Canecas: '<svg viewBox="0 0 32 32"><path d="M6 8h16v15a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z"/><path d="M22 12h3a5 5 0 0 1 0 10h-3"/></svg>',
-  Decoração: '<svg viewBox="0 0 32 32"><path d="M16 28V12M8 18c0-5 3-8 8-8s8 3 8 8M5 25h22"/><path d="M16 12c-4-2-5-5-4-8 4 1 6 4 4 8Z"/></svg>'
+  Decoração: '<svg viewBox="0 0 32 32"><path d="M16 23V17M16 17c-1-5-5-8-9-8 0 5 3 8 9 8Zm0 0c1-6 5-10 11-10 0 6-4 11-11 11ZM16 23c-2-4-5-7-9-8m9 8c3-5 7-8 11-10"/><rect x="7" y="21" width="18" height="5" rx="1"/><path d="M9 26h14l-2 6H11Z"/></svg>',
+  Cadeiras: '<svg viewBox="0 0 32 34"><path d="M11 3h10l1.8 17H9.2Z"/><rect x="8" y="20" width="16" height="4" rx="2"/><path d="M7 21.5H3.5M25 21.5h3.5M5.5 21.5v3.5a4 4 0 0 0 4 4h13a4 4 0 0 0 4-4v-3.5M16 26.5v4M16 30.5l-7 2M16 30.5l7 2"/><circle cx="9" cy="32.5" r="1.8"/><circle cx="16" cy="32.5" r="1.8"/><circle cx="23" cy="32.5" r="1.8"/></svg>'
 };
 
 let products = [];
@@ -71,7 +72,7 @@ function renderProducts() {
 
 function renderCategories(categories) {
   categoryGrid.innerHTML = [
-    ["Todos", '<svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M10 16h12M16 10v12"/></svg>'],
+    ["Todos", '<svg viewBox="0 0 32 32"><path d="M16 4v24M4 16h24"/></svg>'],
     ...categories.map((category) => [category, categoryIcons[category]])
   ].map(([name, icon]) => `
     <button class="category-card ${name === "Todos" ? "active" : ""}" type="button" data-category="${name}">
