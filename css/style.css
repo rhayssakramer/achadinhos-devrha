@@ -99,9 +99,7 @@ button, input { font: inherit; }
   min-height: 390px;
   margin: 0 auto;
   padding: 42px 34px 48px;
-  display: grid;
-  grid-template-columns: 48% 52%;
-  align-items: center;
+  display: block;
   position: relative;
   overflow: hidden;
   border-radius: 22px;
@@ -117,7 +115,14 @@ button, input { font: inherit; }
   z-index: 1;
   pointer-events: none;
 }
-.hero-copy { position: relative; z-index: 3; }
+.hero-copy {
+  position: absolute;
+  left: 34px;
+  top: 42px;
+  z-index: 3;
+  width: 48%;
+  max-width: 560px;
+}
 .eyebrow {
   display: inline-flex;
   border: 1px solid rgba(196,152,255,.18);
@@ -175,9 +180,20 @@ button, input { font: inherit; }
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, var(--bg) 0%, transparent 22%), linear-gradient(0deg, rgba(18,16,26,.25), transparent 50%);
+  background:
+    linear-gradient(90deg, var(--bg) 0%, rgba(18,16,26,.92) 8%, rgba(18,16,26,.35) 18%, transparent 30%),
+    linear-gradient(0deg, rgba(18,16,26,.25), transparent 50%);
+  backdrop-filter: blur(1.5px);
+  mask-image: linear-gradient(90deg, #000 0%, #000 18%, transparent 34%);
 }
-.hero-art img { width: 100%; height: 100%; object-fit: cover; border-radius: 18px; }
+.hero-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+  mask-image: linear-gradient(90deg, transparent 0, rgba(0,0,0,.45) 5%, #000 18%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, rgba(0,0,0,.45) 5%, #000 18%);
+}
 .code-badge {
   position: absolute;
   right: 8%;
@@ -425,9 +441,9 @@ button, input { font: inherit; }
   .nav.open { display: flex; }
   .nav a { width: 100%; height: 70px; font-size: 16px; }
   .nav a.active::after { bottom: 10px; }
-  .hero { margin: 0; min-height: 560px; padding: 38px 20px 30px; grid-template-columns: 1fr; align-items: start; border-radius: 0; }
+  .hero { margin: 0; min-height: 560px; padding: 38px 20px 30px; border-radius: 0; }
   .hero::before { display: none; }
-  .hero-copy { max-width: 560px; }
+  .hero-copy { left: 20px; top: 38px; width: calc(100% - 40px); max-width: 560px; }
   .hero h1 { font-size: 46px; }
   .hero-art { inset: auto 20px 0 20px; height: 230px; }
   .hero-art::after { background: linear-gradient(0deg, var(--bg) 0%, transparent 35%), linear-gradient(90deg, rgba(18,16,26,.7), transparent); }
