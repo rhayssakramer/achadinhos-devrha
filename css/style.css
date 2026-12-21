@@ -142,6 +142,12 @@ button, input { font: inherit; }
   letter-spacing: -3.5px;
 }
 .hero h1 span { color: var(--purple); }
+.hero h1 strong {
+  display: inline-block;
+  font-size: 1.18em;
+  line-height: .92;
+  letter-spacing: -3px;
+}
 .hero h1 b { color: var(--pink); font-size: .7em; }
 .hero-copy > p { max-width: 560px; font-size: 16px; margin: 22px 0 5px; color: #ded8e5; }
 .hero-copy > small { color: #d2cadb; font-size: 14px; }
