@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111019" />
+    <meta
+      name="description"
+      content="Achadinhos da DevRha: tecnologia, conforto e personalidade para o seu setup."
+    />
+    <title>Achadinhos da DevRha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="topo">
+      <a class="brand" href="#inicio" aria-label="Achadinhos da DevRha - início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48">
+            <path d="M12 16.5 24 9l12 7.5v15L24 39l-12-7.5v-15Z" />
+            <path d="m19 28 5-12 5 12M20.5 24.5h7" />
+          </svg>
+        </span>
+        <span>Achadinhos da<br /><strong>DevRha <span class="heart">♥</span></strong></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="active" href="#inicio">Início</a>
+        <a href="#setup">Meu Setup</a>
+        <a href="#achadinhos">Achadinhos</a>
+        <a href="#wishlist">Wishlist</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <div class="socials" aria-label="Redes sociais">
+        <a href="https://youtube.com" target="_blank" rel="noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.1a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9A3 3 0 0 0 3.1 19c1.9.5 8.9.5 8.9.5s7 0 8.9-.5A3 3 0 0 0 23 16.9a31 31 0 0 0 .5-4.9A31 31 0 0 0 23 7.1ZM9.7 15.5v-7l6 3.5-6 3.5Z"/></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://github.com/rhayssakramer" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.88c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94A3.86 3.86 0 0 1 6.06 8.15a3.6 3.6 0 0 1 .1-2.65s.84-.27 2.75 1.02a9.45 9.45 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.37.84.4 1.82.1 2.65a3.86 3.86 0 0 1 1.03 2.68c0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.86V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a>
+      </div>
+
+      <button class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <span class="eyebrow">✦ Curadoria de tecnologia e setup</span>
+          <h1>Achadinhos da<br /><span>DevRha</span> <b>♥</b></h1>
+          <p>Uma seleção de produtos para deixar seu setup mais bonito, confortável e funcional.</p>
+          <small>Feito por uma dev apaixonada por tecnologia. <span>⌨</span></small>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#achadinhos">Explorar achadinhos <span>→</span></a>
+            <a class="button button-secondary" href="#setup"><span class="screen-icon">▱</span> Conhecer meu setup</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração de um setup gamer roxo">
+          <img
+            src="https://images.unsplash.com/photo-1593640495253-23196b27a87f?auto=format&fit=crop&w=1200&q=88"
+            alt="Setup com monitor, teclado e iluminação roxa"
+          />
+          <div class="code-badge" aria-hidden="true">&lt;/&gt;</div>
+        </div>
+      </section>
+
+      <section class="categories" aria-labelledby="category-title">
+        <div class="section-heading">
+          <h2 id="category-title"><span class="heading-icon">▰</span> Explore por categoria</h2>
+          <button class="text-link" id="showAll" type="button">Ver todas as categorias <span>→</span></button>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="curation" id="achadinhos" aria-labelledby="curation-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="curation-title"><span class="heading-icon">☆</span> Destaques da Curadoria</h2>
+            <p>Meus achadinhos favoritos e mais recomendados.</p>
+          </div>
+          <label class="search-box" aria-label="Buscar produtos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="Buscar produto..." />
+          </label>
+        </div>
+        <div class="catalog-layout">
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+          <aside class="about-card" id="sobre">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=85" alt="Foto ilustrativa da DevRha" />
+            <h3>Sobre a DevRha</h3>
+            <p>Sou a Rha Kramer, desenvolvedora full-stack, apaixonada por tecnologia e um setup confortável e com personalidade.</p>
+            <a class="button button-secondary" href="#setup">Saiba mais <span>→</span></a>
+          </aside>
+        </div>
+      </section>
+
+      <section class="setup" id="setup" aria-labelledby="setup-title">
+        <div class="setup-image">
+          <img src="https://images.unsplash.com/photo-1593640495253-23196b27a87f?auto=format&fit=crop&w=1400&q=88" alt="Meu setup de desenvolvimento" />
+        </div>
+        <div class="setup-copy">
+          <span class="eyebrow">✦ Onde a magia acontece</span>
+          <h2 id="setup-title">Meu cantinho de desenvolvimento</h2>
+          <p>Um espaço pensado para produtividade, conforto e boas ideias. Todos os produtos abaixo fazem parte da minha rotina.</p>
+          <div class="setup-tags">
+            <span>Desenvolvimento</span><span>Streaming</span><span>Jogos</span>
+          </div>
+          <a class="button button-primary" href="#achadinhos">Ver produtos do setup <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="wishlist" id="wishlist" aria-labelledby="wishlist-title">
+        <div class="section-heading">
+          <div>
+            <h2 id="wishlist-title"><span class="heading-icon">♡</span> Minha Wishlist</h2>
+            <p>Produtos que estão na minha lista para o próximo upgrade.</p>
+          </div>
+        </div>
+        <div class="product-grid" id="wishlistGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#topo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M12 16.5 24 9l12 7.5v15L24 39l-12-7.5v-15Z"/><path d="m19 28 5-12 5 12M20.5 24.5h7"/></svg>
+        </span>
+        <span>Achadinhos da<br /><strong>DevRha <span class="heart">♥</span></strong></span>
+      </a>
+      <p>Curadoria pessoal de tecnologia e setup.</p>
+      <p class="affiliate">Alguns links podem ser links de afiliados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
