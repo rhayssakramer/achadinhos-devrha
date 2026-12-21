@@ -214,7 +214,58 @@ button, input { font: inherit; }
   flex: 0 0 auto;
   object-fit: contain;
 }
-.category-grid { display: grid; grid-template-columns: repeat(9, 1fr); gap: 10px; }
+.category-carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 24px;
+}
+.category-grid {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 2px 0;
+}
+.category-grid::-webkit-scrollbar { display: none; }
+.category-grid.expanded {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  overflow: visible;
+  padding: 2px 0;
+}
+.category-card {
+  flex: 0 0 calc((100% - 40px) / 5);
+  margin-top: 0.5px;
+  min-width: 0;
+}
+.category-grid.expanded .category-card {
+  width: 100%;
+}
+.category-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+  width: 30px;
+  height: 36px;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: .2s ease;
+}
+.category-arrow[hidden] { display: none; }
+.category-arrow:hover { background: transparent; }
+.category-arrow img { width: 22px; height: 22px; object-fit: contain; }
+.category-arrow-left { left: -28px; }
+.category-arrow-left img { transform: rotate(180deg); }
+.category-arrow-right { right: -28px; }
+.category-carousel.expanded .category-arrow { display: none; }
 .category-card {
   height: 86px;
   border: 1px solid rgba(171,120,247,.04);
@@ -383,6 +434,8 @@ button, input { font: inherit; }
   .hero-actions { flex-wrap: wrap; }
   .categories, .curation, .wishlist { padding: 28px 18px 12px; }
   .category-grid { grid-template-columns: repeat(3, 1fr); }
+  .category-card { flex-basis: calc((100% - 10px) / 2); }
+  .category-grid.expanded { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .section-heading { align-items: start; }
   .text-link { display: none; }
   .curation .section-heading { display: grid; gap: 12px; }
@@ -402,6 +455,8 @@ button, input { font: inherit; }
   .hero-copy > p { max-width: 330px; }
   .hero-actions .button { width: 100%; }
   .category-grid { grid-template-columns: repeat(2, 1fr); }
+  .category-card { flex-basis: 100%; }
+  .category-grid.expanded { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .product-grid, .wishlist .product-grid { grid-template-columns: 1fr; }
   .product-image { height: 210px; }
   .section-heading h2 { font-size: 18px; }

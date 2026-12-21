@@ -7,7 +7,13 @@ const categoryIcons = {
   Iluminação: '<svg viewBox="0 0 32 32"><path d="M11 26h10M13 29h6M16 3a9 9 0 0 0-5 16v4h10v-4a9 9 0 0 0-5-16Z"/></svg>',
   Organização: '<svg viewBox="0 0 32 32"><path d="M16 29V10M8 16c0-4 3-7 8-7 5 0 8 3 8 7M6 21c0-3 2-5 5-5m10 0c3 0 5 2 5 5"/><path d="M16 10c-4-2-5-5-4-8 4 1 6 4 4 8Zm0 0c4-2 5-5 4-8-4 1-6 4-4 8Z"/></svg>',
   Gamer: '<svg viewBox="0 0 32 32"><path d="M8 10h16l4 12-5 4-4-5h-6l-4 5-5-4 4-12Z"/><path d="M10 15v6m-3-3h6m9-2h.01m3 3h.01"/></svg>',
-  "Criação de conteúdo": '<svg viewBox="0 0 32 32"><rect x="3" y="8" width="26" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M22 8l2-4h4l-2 4"/></svg>'
+  "Criação de conteúdo": '<svg viewBox="0 0 32 32"><rect x="3" y="8" width="26" height="18" rx="3"/><circle cx="16" cy="17" r="5"/><path d="M22 8l2-4h4l-2 4"/></svg>',
+  Mesas: '<svg viewBox="0 0 32 32"><path d="M3 9h26v5H3zm3 5v14m20-14v14M10 14h12"/></svg>',
+  Energia: '<svg viewBox="0 0 32 32"><path d="m18 2-10 16h8l-2 12 10-17h-8z"/></svg>',
+  Periféricos: '<svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="17" rx="2"/><path d="M11 27h10M16 23v4M7 10h18"/></svg>',
+  Adesivos: '<svg viewBox="0 0 32 32"><path d="m7 3 18 3 3 18-14 5L3 16Z"/><path d="m8 9 9 2 2 9-8 3-5-5Z"/></svg>',
+  Canecas: '<svg viewBox="0 0 32 32"><path d="M6 8h16v15a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z"/><path d="M22 12h3a5 5 0 0 1 0 10h-3"/></svg>',
+  Decoração: '<svg viewBox="0 0 32 32"><path d="M16 28V12M8 18c0-5 3-8 8-8s8 3 8 8M5 25h22"/><path d="M16 12c-4-2-5-5-4-8 4 1 6 4 4 8Z"/></svg>'
 };
 
 let products = [];
@@ -126,9 +132,54 @@ document.querySelector("#showAll").addEventListener("click", () => {
   categoryGrid.querySelectorAll(".category-card").forEach((item) => {
     item.classList.toggle("active", item.dataset.category === "Todos");
   });
+  const expanded = categoryGrid.classList.toggle("expanded");
+  categoryGrid.closest(".category-carousel").classList.toggle("expanded", expanded);
+  const showAllButton = document.querySelector("#showAll");
+  showAllButton.childNodes[0].textContent = expanded ? "Mostrar menos " : "Ver todas as categorias ";
+  showAllButton.classList.toggle("expanded", expanded);
+  window.setTimeout(updateCategoryArrows, 0);
   renderProducts();
-  document.querySelector("#achadinhos").scrollIntoView({ behavior: "smooth" });
 });
+
+const categoryPrev = document.querySelector("#categoryPrev");
+const categoryNext = document.querySelector("#categoryNext");
+
+function updateCategoryArrows() {
+  const atStart = categoryGrid.scrollLeft <= 2;
+  const atEnd = categoryGrid.scrollLeft + categoryGrid.clientWidth >= categoryGrid.scrollWidth - 2;
+  categoryPrev.hidden = atStart || categoryGrid.classList.contains("expanded");
+  categoryNext.hidden = atEnd || categoryGrid.classList.contains("expanded");
+}
+
+function moveCategories(direction) {
+  categoryGrid.scrollBy({ left: direction * 240, behavior: "smooth" });
+  window.setTimeout(updateCategoryArrows, 350);
+}
+
+let categoryHoverTimer = null;
+
+function startCategoryHover(direction) {
+  if (categoryGrid.classList.contains("expanded")) return;
+  moveCategories(direction);
+  categoryHoverTimer = window.setInterval(() => moveCategories(direction), 450);
+}
+
+function stopCategoryHover() {
+  if (categoryHoverTimer) {
+    window.clearInterval(categoryHoverTimer);
+    categoryHoverTimer = null;
+  }
+}
+
+categoryPrev.addEventListener("click", () => moveCategories(-1));
+categoryNext.addEventListener("click", () => moveCategories(1));
+categoryPrev.addEventListener("mouseenter", () => startCategoryHover(-1));
+categoryNext.addEventListener("mouseenter", () => startCategoryHover(1));
+categoryPrev.addEventListener("mouseleave", stopCategoryHover);
+categoryNext.addEventListener("mouseleave", stopCategoryHover);
+categoryGrid.addEventListener("scroll", updateCategoryArrows);
+window.addEventListener("resize", updateCategoryArrows);
+updateCategoryArrows();
 
 const menuButton = document.querySelector(".menu-button");
 const nav = document.querySelector(".nav");
