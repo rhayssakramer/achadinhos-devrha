@@ -34,12 +34,17 @@
       "note": "Escolhi este modelo para ter uma tela gamer fluida, com boa fidelidade de cores para trabalhar, estudar e jogar.",
       "image": "img/products/lg-ultragear-27g411b.png",
       "amazon": "https://link.amazon/B031pJOCw",
-      "shopee": "",
+      "shopee": "https://s.shopee.com.br/4LLu4t33zd",
       "stores": [
         {
           "name": "Amazon",
           "url": "https://link.amazon/B031pJOCw",
           "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/4LLu4t33zd",
+          "type": "shopee"
         }
       ]
     },
@@ -81,12 +86,80 @@
       "note": "Não tenho este modelo, mas indico como opção semelhante ao meu monitor. Escolha para quem busca uma taxa de atualização maior: 180Hz em vez de 144Hz.",
       "image": "img/products/lg-ultragear-27gs60f.png",
       "amazon": "https://link.amazon/B09qVhSTq",
-      "shopee": "",
+      "shopee": "https://s.shopee.com.br/6q3F3Xafu6",
       "stores": [
         {
           "name": "Amazon",
           "url": "https://link.amazon/B09qVhSTq",
           "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/6q3F3Xafu6",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "lg-ultragear-24g411b",
+      "name": "LG UltraGear 24\" 144Hz 24G411B",
+      "category": "Monitores",
+      "status": "alternative",
+      "description": "Monitor gamer IPS Full HD de 24\", com 144Hz nativo, 1ms (MBR), HDR10 e FreeSync.",
+      "features": [
+        "Tela IPS de 24 polegadas com resolução Full HD",
+        "Taxa de atualização nativa de 144Hz",
+        "Tempo de resposta de 1ms (MBR)",
+        "NVIDIA G-SYNC e AMD FreeSync",
+        "Compatibilidade com HDR10",
+        "Cobertura sRGB"
+      ],
+      "note": "Não tenho este modelo, mas indico como alternativa menor ao monitor de 27 polegadas para quem tem uma mesa mais compacta.",
+      "image": "img/products/lg-ultragear-24g411b.png",
+      "amazon": "https://link.amazon/B02EJgbTk",
+      "shopee": "https://s.shopee.com.br/LplJlHW5s",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B02EJgbTk",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/LplJlHW5s",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "lg-ultragear-24gs60f",
+      "name": "Monitor LG UltraGear 24\" 24GS60F-B",
+      "category": "Monitores",
+      "status": "alternative",
+      "description": "Monitor gamer IPS Full HD de 24\", com 180Hz, 1ms (GtG), HDR10 e 99% sRGB.",
+      "features": [
+        "Tela IPS de 24 polegadas com resolução Full HD",
+        "Taxa de atualização de 180Hz",
+        "Tempo de resposta de 1ms (GtG)",
+        "NVIDIA G-SYNC e AMD FreeSync",
+        "Compatibilidade com HDR10",
+        "Cobertura de 99% do espaço sRGB",
+        "Entradas HDMI e DisplayPort"
+      ],
+      "note": "Não tenho este modelo, mas indico como opção compacta para quem quer uma tela de 24 polegadas com taxa de atualização de 180Hz.",
+      "image": "img/products/lg-ultragear-24gs60f.png",
+      "amazon": "https://link.amazon/B0dJAxhdK",
+      "shopee": "https://s.shopee.com.br/40j3gMxqyI",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0dJAxhdK",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/40j3gMxqyI",
+          "type": "shopee"
         }
       ]
     }
