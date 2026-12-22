@@ -49,26 +49,6 @@
       ]
     },
     {
-      "id": "organizador-desk",
-      "name": "Organizador Minimalista de Mesa",
-      "category": "Organização",
-      "status": "wishlist",
-      "description": "Uma solução simples para manter cabos e acessórios sempre no lugar.",
-      "image": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
-      "id": "webcam-criadores",
-      "name": "Webcam Full HD para Criadores",
-      "category": "Criação de conteúdo",
-      "status": "wishlist",
-      "description": "Imagem nítida para lives, reuniões e conteúdos do canal.",
-      "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
       "id": "lg-ultragear-27gs60f",
       "name": "Monitor LG UltraGear 27\" 27GS60F-B",
       "category": "Monitores",
@@ -605,6 +585,29 @@
         {
           "name": "Shopee",
           "url": "https://s.shopee.com.br/3LTNuCir6T",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "luz-fundo-usb-ambilight-rgbic",
+      "name": "Luz de Fundo USB 5V Ambilight RGBIC para Monitor",
+      "category": "Iluminação",
+      "status": "wishlist",
+      "description": "Fita de luz de fundo RGBIC com conexão USB 5V para sincronização imersiva com monitor de computador.",
+      "features": [
+        "Alimentação USB 5V",
+        "Iluminação RGBIC",
+        "Efeito Ambilight para monitor",
+        "Instalação com fita adesiva",
+        "Uso em setups de computador e jogos"
+      ],
+      "image": "img/products/luz-fundo-usb-ambilight-rgbic.png",
+      "shopee": "https://s.shopee.com.br/A00HvM6KF3",
+      "stores": [
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/A00HvM6KF3",
           "type": "shopee"
         }
       ]
