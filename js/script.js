@@ -22,10 +22,19 @@ let activeCategory = "Todos";
 let searchTerm = "";
 let wishlistSearchTerm = "";
 let recommendationsSearchTerm = "";
+const mobileProducts = window.matchMedia("(max-width: 780px)");
+const visibleLimits = {
+  highlights: mobileProducts.matches ? 2 : 5,
+  wishlist: mobileProducts.matches ? 2 : 5,
+  recommendations: mobileProducts.matches ? 2 : 5
+};
 
 const productGrid = document.querySelector("#productGrid");
 const wishlistGrid = document.querySelector("#wishlistGrid");
 const recommendationsGrid = document.querySelector("#recommendationsGrid");
+const productLoadMore = document.querySelector("#productLoadMore");
+const wishlistLoadMore = document.querySelector("#wishlistLoadMore");
+const recommendationsLoadMore = document.querySelector("#recommendationsLoadMore");
 const categoryGrid = document.querySelector("#categoryGrid");
 
 function statusLabel(status) {
@@ -64,30 +73,64 @@ function productMatchesSearch(product, term) {
     .includes(term.trim().toLowerCase());
 }
 
+function renderProductSection(items, grid, button, section, term, emptyMessage) {
+  const searching = term.trim().length > 0;
+  const initialLimit = mobileProducts.matches ? 2 : 5;
+  const limit = searching ? items.length : visibleLimits[section];
+  const allVisible = limit >= items.length;
+
+  grid.innerHTML = items.length
+    ? items.slice(0, limit).map(productCard).join("")
+    : `<p class="empty-state">${emptyMessage}</p>`;
+
+  button.textContent = allVisible ? "Mostrar menos" : "Ver mais";
+  button.disabled = searching || items.length <= initialLimit;
+  button.setAttribute("aria-expanded", String(!allVisible ? false : items.length > initialLimit));
+}
+
 function renderProducts() {
-  const filtered = products.filter((product) => {
+  const highlightedProducts = products.filter((product) => {
     if (["wishlist", "alternative"].includes(product.status)) return false;
     const categoryMatch = activeCategory === "Todos" || product.category === activeCategory;
     const searchMatch = productMatchesSearch(product, searchTerm);
     return categoryMatch && searchMatch;
   });
-  productGrid.innerHTML = filtered.length
-    ? filtered.map(productCard).join("")
-    : '<p class="empty-state">Nenhum produto encontrado nesta seleção.</p>';
+  renderProductSection(
+    highlightedProducts,
+    productGrid,
+    productLoadMore,
+    "highlights",
+    searchTerm,
+    "Nenhum produto encontrado nos seus destaques."
+  );
 
   const wishlistProducts = products.filter((product) =>
     product.status === "wishlist" && productMatchesSearch(product, wishlistSearchTerm)
   );
-  wishlistGrid.innerHTML = wishlistProducts.length
-    ? wishlistProducts.map(productCard).join("")
-    : '<p class="empty-state">Nenhum item na wishlist por enquanto.</p>';
+  renderProductSection(
+    wishlistProducts,
+    wishlistGrid,
+    wishlistLoadMore,
+    "wishlist",
+    wishlistSearchTerm,
+    wishlistSearchTerm.trim()
+      ? "Nenhum item da wishlist corresponde à sua busca."
+      : "Nenhum item na wishlist por enquanto."
+  );
 
   const alternativeProducts = products.filter((product) =>
     product.status === "alternative" && productMatchesSearch(product, recommendationsSearchTerm)
   );
-  recommendationsGrid.innerHTML = alternativeProducts.length
-    ? alternativeProducts.map(productCard).join("")
-    : '<p class="empty-state">Novas alternativas serão adicionadas em breve.</p>';
+  renderProductSection(
+    alternativeProducts,
+    recommendationsGrid,
+    recommendationsLoadMore,
+    "recommendations",
+    recommendationsSearchTerm,
+    recommendationsSearchTerm.trim()
+      ? "Nenhuma indicação corresponde à sua busca."
+      : "Novas alternativas serão adicionadas em breve."
+  );
   bindProductDetails();
 }
 
@@ -198,6 +241,39 @@ document.querySelector("#wishlistSearchInput").addEventListener("input", (event)
 
 document.querySelector("#recommendationsSearchInput").addEventListener("input", (event) => {
   recommendationsSearchTerm = event.target.value;
+  renderProducts();
+});
+
+function bindLoadMore(button, section) {
+  button.addEventListener("click", () => {
+    const items = section === "highlights"
+      ? products.filter((product) =>
+          !["wishlist", "alternative"].includes(product.status) &&
+          (activeCategory === "Todos" || product.category === activeCategory) &&
+          productMatchesSearch(product, searchTerm)
+        )
+      : products.filter((product) =>
+          product.status === (section === "wishlist" ? "wishlist" : "alternative") &&
+          productMatchesSearch(product, section === "wishlist" ? wishlistSearchTerm : recommendationsSearchTerm)
+        );
+    const initialLimit = mobileProducts.matches ? 2 : 5;
+
+    visibleLimits[section] = visibleLimits[section] >= items.length
+      ? initialLimit
+      : Math.min(visibleLimits[section] + 4, items.length);
+    renderProducts();
+  });
+}
+
+bindLoadMore(productLoadMore, "highlights");
+bindLoadMore(wishlistLoadMore, "wishlist");
+bindLoadMore(recommendationsLoadMore, "recommendations");
+
+mobileProducts.addEventListener("change", () => {
+  const initialLimit = mobileProducts.matches ? 2 : 5;
+  Object.keys(visibleLimits).forEach((section) => {
+    visibleLimits[section] = initialLimit;
+  });
   renderProducts();
 });
 
