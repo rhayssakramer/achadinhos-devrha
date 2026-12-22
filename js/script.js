@@ -20,6 +20,8 @@ const categoryIcons = {
 let products = [];
 let activeCategory = "Todos";
 let searchTerm = "";
+let wishlistSearchTerm = "";
+let recommendationsSearchTerm = "";
 
 const productGrid = document.querySelector("#productGrid");
 const wishlistGrid = document.querySelector("#wishlistGrid");
@@ -56,25 +58,33 @@ function productCard(product) {
     </article>`;
 }
 
+function productMatchesSearch(product, term) {
+  return `${product.name} ${product.category} ${product.description}`
+    .toLowerCase()
+    .includes(term.trim().toLowerCase());
+}
+
 function renderProducts() {
   const filtered = products.filter((product) => {
     if (["wishlist", "alternative"].includes(product.status)) return false;
     const categoryMatch = activeCategory === "Todos" || product.category === activeCategory;
-    const searchMatch = `${product.name} ${product.category} ${product.description}`
-      .toLowerCase()
-      .includes(searchTerm.toLowerCase());
+    const searchMatch = productMatchesSearch(product, searchTerm);
     return categoryMatch && searchMatch;
   });
   productGrid.innerHTML = filtered.length
     ? filtered.map(productCard).join("")
     : '<p class="empty-state">Nenhum produto encontrado nesta seleção.</p>';
 
-  const wishlistProducts = products.filter((product) => product.status === "wishlist");
+  const wishlistProducts = products.filter((product) =>
+    product.status === "wishlist" && productMatchesSearch(product, wishlistSearchTerm)
+  );
   wishlistGrid.innerHTML = wishlistProducts.length
     ? wishlistProducts.map(productCard).join("")
     : '<p class="empty-state">Nenhum item na wishlist por enquanto.</p>';
 
-  const alternativeProducts = products.filter((product) => product.status === "alternative");
+  const alternativeProducts = products.filter((product) =>
+    product.status === "alternative" && productMatchesSearch(product, recommendationsSearchTerm)
+  );
   recommendationsGrid.innerHTML = alternativeProducts.length
     ? alternativeProducts.map(productCard).join("")
     : '<p class="empty-state">Novas alternativas serão adicionadas em breve.</p>';
@@ -178,6 +188,16 @@ async function init() {
 
 document.querySelector("#searchInput").addEventListener("input", (event) => {
   searchTerm = event.target.value;
+  renderProducts();
+});
+
+document.querySelector("#wishlistSearchInput").addEventListener("input", (event) => {
+  wishlistSearchTerm = event.target.value;
+  renderProducts();
+});
+
+document.querySelector("#recommendationsSearchInput").addEventListener("input", (event) => {
+  recommendationsSearchTerm = event.target.value;
   renderProducts();
 });
 

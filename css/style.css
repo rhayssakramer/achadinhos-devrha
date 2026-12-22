@@ -701,7 +701,7 @@ body.modal-open { overflow: hidden; }
   .category-grid.expanded { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .section-heading { align-items: start; }
   .text-link { display: none; }
-  .curation .section-heading { display: grid; gap: 12px; }
+  .curation .section-heading, .wishlist .section-heading, .recommendations .section-heading { display: grid; gap: 12px; }
   .search-box { width: 100%; }
   .product-grid, #productGrid, .wishlist .product-grid, .recommendations .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .setup-section { margin: 20px 0 50px; padding: 0 18px; }

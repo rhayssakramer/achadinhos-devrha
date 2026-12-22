@@ -125,8 +125,12 @@
             <h2 id="wishlist-title"><span class="heading-icon">🤍</span> Minha Wishlist</h2>
             <p>Produtos que estão na minha lista para o próximo upgrade.</p>
           </div>
+          <label class="search-box" aria-label="Buscar na Wishlist">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="wishlistSearchInput" type="search" placeholder="Buscar na wishlist..." />
+          </label>
         </div>
-        <div class="product-grid" id="wishlistGrid"></div>
+        <div class="product-grid" id="wishlistGrid" aria-live="polite"></div>
       </section>
 
       <section class="recommendations" id="alternativas" aria-labelledby="recommendations-title">
@@ -135,8 +139,12 @@
             <h2 id="recommendations-title"><span class="heading-icon">✨</span> Outras opções que indico</h2>
             <p>Variações de cor, tamanho e modelos semelhantes aos produtos da curadoria.</p>
           </div>
+          <label class="search-box" aria-label="Buscar nas recomendações">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="recommendationsSearchInput" type="search" placeholder="Buscar indicação..." />
+          </label>
         </div>
-        <div class="product-grid" id="recommendationsGrid"></div>
+        <div class="product-grid" id="recommendationsGrid" aria-live="polite"></div>
       </section>
 
       <section class="setup-section" id="setup" aria-labelledby="setup-title">
