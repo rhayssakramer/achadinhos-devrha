@@ -52,7 +52,7 @@ button, input { font: inherit; }
 }
 .brand strong {
   display: block;
-  font-size: 22px;
+  font-size: 20px;
   line-height: 1;
 }
 .brand-mark {
@@ -640,7 +640,7 @@ button, input { font: inherit; }
   .about-values h2 { font-size: 27px; }
   .about-quote { grid-template-columns: 150px minmax(0, 1fr); align-items: center; justify-items: stretch; }
   .about-quote > img { width: 150px; height: 180px; border-radius: 22px; }
-  .about-values blockquote { font-size: 19px; }
+  .about-values blockquote { font-size: 18px; }
   .footer { margin: 0 18px; grid-template-columns: 1fr; gap: 20px; text-align: center; }
   .footer-brand { justify-self: center; }
   .footer-center { grid-column: 1; }
@@ -659,7 +659,7 @@ button, input { font: inherit; }
   .section-heading h2 { font-size: 18px; }
   .about-hero h1 { font-size: 39px; }
   .about-photo { min-height: 270px; }
-  .about-values blockquote { font-size: 17px; padding-left: 18px; }
+  .about-values blockquote { font-size: 16px; padding-left: 18px; }
   .about-quote { grid-template-columns: 1fr; justify-items: center; }
   .about-quote > img { width: 180px; height: 210px; }
 }
