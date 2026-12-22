@@ -162,6 +162,54 @@
           "type": "shopee"
         }
       ]
+    },
+    {
+      "id": "redragon-gloria-pro",
+      "name": "Teclado Redragon Gloria Pro RGB",
+      "category": "Teclados",
+      "status": "owned",
+      "description": "Teclado mecânico gamer compacto branco e azul, com iluminação RGB e switches Bumblebee.",
+      "features": [
+        "Formato compacto para liberar espaço na mesa",
+        "Switches mecânicos Bumblebee",
+        "Iluminação RGB",
+        "Acabamento branco e azul",
+        "Conexão voltada para uso gamer e produtividade"
+      ],
+      "note": "Teclado que comprei para o meu setup. Gosto do formato compacto, do visual branco e azul e da iluminação RGB.",
+      "image": "img/products/redragon-gloria-pro.png",
+      "amazon": "https://link.amazon/B0cp2X45O",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0cp2X45O",
+          "type": "amazon"
+        }
+      ]
+    },
+    {
+      "id": "redragon-gloria-k664",
+      "name": "Teclado Redragon Gloria K664-RGB",
+      "category": "Teclados",
+      "status": "alternative",
+      "description": "Teclado mecânico gamer preto com estrutura gasket mount, iluminação RGB e switches marrom.",
+      "features": [
+        "Estrutura gasket mount",
+        "Switches mecânicos marrom",
+        "Iluminação RGB",
+        "Acabamento preto",
+        "Alternativa com proposta de digitação mais suave"
+      ],
+      "note": "Não tenho este teclado, mas indico para quem prefere o visual preto e quer experimentar a estrutura gasket mount.",
+      "image": "img/products/redragon-gloria-k664.png",
+      "amazon": "https://link.amazon/B01lB88xs",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B01lB88xs",
+          "type": "amazon"
+        }
+      ]
     }
   ]
 }
