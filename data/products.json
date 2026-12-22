@@ -611,6 +611,29 @@
           "type": "shopee"
         }
       ]
+    },
+    {
+      "id": "cadeira-celentia-a161",
+      "name": "Cadeira Ergonômica Escritório Celentia A161",
+      "category": "Cadeiras",
+      "status": "owned",
+      "description": "Cadeira ergonômica Celentia A161 com encosto em mesh, apoio de cabeça e braços ajustáveis.",
+      "features": [
+        "Encosto em mesh para ventilação",
+        "Apoio de cabeça ajustável",
+        "Braços reguláveis",
+        "Assento com espuma de densidade controlada",
+        "Estrutura robusta com suporte para até 120 kg"
+      ],
+      "image": "img/products/cadeira-celentia-a161.png",
+      "sensetup": "https://sensetup.com.br/products/cadeira-ergonomica-a161?variant=47397795889474",
+      "stores": [
+        {
+          "name": "Sensetup",
+          "url": "https://sensetup.com.br/products/cadeira-ergonomica-a161?variant=47397795889474",
+          "type": "sensetup"
+        }
+      ]
     }
   ]
 }

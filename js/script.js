@@ -62,6 +62,7 @@ function productCard(product) {
           ${product.amazon ? `<a class="store-button amazon" href="${product.amazon}" target="_blank" rel="noreferrer">Ver na Amazon</a>` : ""}
           ${product.shopee ? `<a class="store-button shopee ${product.amazon ? "secondary" : ""}" href="${product.shopee}" target="_blank" rel="noreferrer">Ver na Shopee</a>` : ""}
           ${product.kalunga ? `<a class="store-button kalunga" href="${product.kalunga}" target="_blank" rel="noreferrer">Ver na Kalunga</a>` : ""}
+          ${product.sensetup ? `<a class="store-button sensetup" href="${product.sensetup}" target="_blank" rel="noreferrer">Ver na Sensetup</a>` : ""}
         </div>
       </div>
     </article>`;

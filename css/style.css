@@ -404,6 +404,7 @@ button, input { font: inherit; }
 .store-button.kabum::before { content: "K"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #ff6500; color: white; font-size: 8px; font-weight: 700; }
 .store-button.pichau::before { content: "P"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #e60000; color: white; font-size: 8px; font-weight: 700; }
 .store-button.kalunga::before { content: "K"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #135aa9; color: white; font-size: 8px; font-weight: 700; }
+.store-button.sensetup::before { content: "S"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #e6007e; color: white; font-size: 8px; font-weight: 700; }
 
 body.modal-open { overflow: hidden; }
 .product-modal {
