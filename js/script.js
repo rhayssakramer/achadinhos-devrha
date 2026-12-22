@@ -38,7 +38,6 @@ function productCard(product) {
     <article class="product-card" tabindex="0" role="button" data-product-id="${product.id}" aria-label="Ver mais informações sobre ${product.name}">
       <div class="product-image">
         <img src="${product.image}" alt="${product.name}" loading="lazy" />
-        <button class="favorite" type="button" aria-label="Favoritar ${product.name}" data-id="${product.id}">♡</button>
         ${statusLabel(product.status)}
       </div>
       <div class="product-body">
@@ -78,7 +77,7 @@ function renderProducts() {
   recommendationsGrid.innerHTML = alternativeProducts.length
     ? alternativeProducts.map(productCard).join("")
     : '<p class="empty-state">Novas alternativas serão adicionadas em breve.</p>';
-  bindFavorites();
+  bindProductDetails();
 }
 
 function renderCategories(categories) {
@@ -102,28 +101,10 @@ function renderCategories(categories) {
   });
 }
 
-function bindFavorites() {
-  document.querySelectorAll(".favorite").forEach((button) => {
-    const id = button.dataset.id;
-    const favorites = JSON.parse(localStorage.getItem("devrha-favorites") || "[]");
-    if (favorites.includes(id)) {
-      button.classList.add("active");
-      button.textContent = "♥";
-    }
-    button.addEventListener("click", (event) => {
-      event.stopPropagation();
-      const stored = JSON.parse(localStorage.getItem("devrha-favorites") || "[]");
-      const exists = stored.includes(id);
-      const next = exists ? stored.filter((item) => item !== id) : [...stored, id];
-      localStorage.setItem("devrha-favorites", JSON.stringify(next));
-      button.classList.toggle("active", !exists);
-      button.textContent = exists ? "♡" : "♥";
-    });
-  });
-
+function bindProductDetails() {
   document.querySelectorAll(".product-card, .details-link").forEach((element) => {
     const open = (event) => {
-      if (event.target.closest("a, .favorite")) return;
+      if (event.target.closest("a")) return;
       if (event.currentTarget.classList.contains("details-link")) event.stopPropagation();
       if (event.type === "keydown" && !["Enter", " "].includes(event.key)) return;
       if (event.type === "keydown") event.preventDefault();
