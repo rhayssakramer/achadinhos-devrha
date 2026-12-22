@@ -179,11 +179,17 @@
       "note": "Teclado que comprei para o meu setup. Gosto do formato compacto, do visual branco e azul e da iluminação RGB.",
       "image": "img/products/redragon-gloria-pro.png",
       "amazon": "https://link.amazon/B0cp2X45O",
+      "shopee": "https://s.shopee.com.br/115T1rXldO",
       "stores": [
         {
           "name": "Amazon",
           "url": "https://link.amazon/B0cp2X45O",
           "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/115T1rXldO",
+          "type": "shopee"
         }
       ]
     },
@@ -208,6 +214,34 @@
           "name": "Amazon",
           "url": "https://link.amazon/B01lB88xs",
           "type": "amazon"
+        }
+      ]
+    },
+    {
+      "id": "redragon-gloria-switch-red",
+      "name": "Teclado Mecânico Gamer Redragon Gloria, Switch Red, RGB",
+      "category": "Teclados",
+      "status": "alternative",
+      "description": "Teclado mecânico gamer Redragon Gloria com switches Red e iluminação RGB.",
+      "features": [
+        "Switches mecânicos Red",
+        "Iluminação RGB",
+        "Modelo gamer da linha Redragon Gloria"
+      ],
+      "note": "Indico esta versão para quem prefere a resposta mais leve e linear dos switches Red.",
+      "image": "img/products/redragon-gloria-switch-red.png",
+      "amazon": "https://link.amazon/B0eMkSyqF",
+      "shopee": "https://s.shopee.com.br/3Vmo0UNNEW",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0eMkSyqF",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/3Vmo0UNNEW",
+          "type": "shopee"
         }
       ]
     }
