@@ -344,7 +344,7 @@ button, input { font: inherit; }
 .status {
   position: absolute; left: 8px; bottom: 7px;
   border-radius: 999px; padding: 4px 8px;
-  background: #a777df; color: #fff; font-size: 9px; font-weight: 800;
+  background: #8f56d4; color: #fff; font-size: 9px; font-weight: 800;
 }
 .status.wishlist { background: #d7b36b; color: #241a10; }
 .status.find { background: #55a6ad; }

@@ -30,7 +30,7 @@ function statusLabel(status) {
   if (status === "wishlist") return '<span class="status wishlist">♡ Wishlist</span>';
   if (status === "find") return '<span class="status find">★ Achadinho</span>';
   if (status === "alternative") return '<span class="status alternative">✦ Também indico</span>';
-  return '<span class="status">♥ Tenho e recomendo</span>';
+  return '<span class="status">★ Tenho e recomendo</span>';
 }
 
 function productCard(product) {
@@ -57,7 +57,7 @@ function productCard(product) {
 
 function renderProducts() {
   const filtered = products.filter((product) => {
-    if (product.status === "alternative") return false;
+    if (["wishlist", "alternative"].includes(product.status)) return false;
     const categoryMatch = activeCategory === "Todos" || product.category === activeCategory;
     const searchMatch = `${product.name} ${product.category} ${product.description}`
       .toLowerCase()
