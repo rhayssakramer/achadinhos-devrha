@@ -368,7 +368,17 @@ button, input { font: inherit; }
 .about-card p { margin: 0 0 12px; color: #bfb5ca; font-size: 10px; line-height: 1.55; }
 .about-card .button { width: 100%; min-height: 36px; font-size: 11px; }
 
-.setup { max-width: 1252px; min-height: 330px; margin: 50px auto 20px; display: grid; grid-template-columns: 55% 45%; background: #1a1724; border: 1px solid #2d2639; border-radius: 14px; overflow: hidden; }
+.setup-section {
+  max-width: 1320px;
+  margin: 50px auto 20px;
+  padding: 0 34px;
+}
+.setup-section > .section-heading {
+  max-width: 1252px;
+  margin: 0 auto 16px;
+  padding: 0;
+}
+.setup { max-width: 1252px; min-height: 330px; margin: 16px auto 20px; display: grid; grid-template-columns: 55% 45%; background: #1a1724; border: 1px solid #2d2639; border-radius: 14px; overflow: hidden; }
 .setup-image img { width: 100%; height: 100%; object-fit: cover; }
 .setup-copy { padding: 42px; display: flex; flex-direction: column; align-items: start; justify-content: center; }
 .setup-copy h2 { margin: 0 0 12px; max-width: 420px; font-family: "Syne", sans-serif; font-size: 32px; line-height: 1.05; }
@@ -426,7 +436,7 @@ button, input { font: inherit; }
   .category-grid { grid-template-columns: repeat(5, 1fr); }
   .catalog-layout { grid-template-columns: 1fr; }
   .about-card { display: none; }
-  .setup { margin-left: 34px; margin-right: 34px; }
+  .setup { margin-left: 0; margin-right: 0; }
 }
 @media (max-width: 780px) {
   :root { --header-height: 68px; }
@@ -463,7 +473,8 @@ button, input { font: inherit; }
   .curation .section-heading { display: grid; gap: 12px; }
   .search-box { width: 100%; }
   .product-grid, .wishlist .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .setup { margin: 38px 18px 10px; grid-template-columns: 1fr; }
+  .setup-section { margin: 38px 0 10px; padding: 0 18px; }
+  .setup { margin: 16px 0 10px; grid-template-columns: 1fr; }
   .setup-image { height: 240px; }
   .setup-copy { padding: 28px 22px; }
   .footer { margin: 0 18px; grid-template-columns: 1fr; gap: 20px; text-align: center; }
