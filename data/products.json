@@ -634,6 +634,52 @@
           "type": "sensetup"
         }
       ]
+    },
+    {
+      "id": "painel-metalico-cinza-60x40",
+      "name": "Painel Metálico Ultra Fino Cinza 60x40",
+      "category": "Decoração",
+      "status": "wishlist",
+      "description": "Painel metálico ultra fino cinza de 60x40cm para organizar fotos, recados e ímãs.",
+      "features": [
+        "Medidas de 60x40cm",
+        "Cor cinza",
+        "Estrutura metálica ultra fina sem dobras",
+        "Uso como mural de fotos e recados",
+        "Compatível com acessórios magnéticos"
+      ],
+      "image": "img/products/painel-metalico-cinza.png",
+      "shopee": "https://s.shopee.com.br/5Av2BziIJR",
+      "stores": [
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/5Av2BziIJR",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "pegboard-branco-56x56",
+      "name": "Pegboard Painel Organizador Branco 56x56cm",
+      "category": "Organização",
+      "status": "wishlist",
+      "description": "Painel pegboard branco de 56x56cm para organizar acessórios e decorar o setup home office.",
+      "features": [
+        "Medidas de 56x56cm",
+        "Cor branca",
+        "Painel perfurado para acessórios",
+        "Organização modular",
+        "Uso em setup home office"
+      ],
+      "image": "img/products/pegboard-branco-56x56.png",
+      "shopee": "https://s.shopee.com.br/5VXsaekHYC",
+      "stores": [
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/5VXsaekHYC",
+          "type": "shopee"
+        }
+      ]
     }
   ]
 }
