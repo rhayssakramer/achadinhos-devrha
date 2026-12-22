@@ -348,7 +348,7 @@ button, input { font: inherit; }
 }
 .status.wishlist { background: #d7b36b; color: #241a10; }
 .status.find { background: #55a6ad; }
-.status.alternative { background: #9e6acb; }
+.status.alternative { background: #3f8f9c; color: #fff; }
 .product-body { padding: 11px 12px 12px; }
 .product-category { color: #b8acc7; font-size: 9px; margin-bottom: 3px; }
 .product-meta-row {
