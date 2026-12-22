@@ -49,14 +49,29 @@
       "shopee": "https://shopee.com.br/"
     },
     {
-      "id": "monitor-lg",
-      "name": "Monitor LG 27\" 4K",
+      "id": "monitor-lg-ultragear-27g411b",
+      "name": "LG UltraGear 27\" 144Hz 27G411B",
       "category": "Monitores",
-      "status": "wishlist",
-      "description": "Qualidade de imagem e espaço na tela para trabalhar, criar e relaxar.",
-      "image": "https://images.unsplash.com/photo-1593640495253-23196b27a87f?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
+      "status": "owned",
+      "description": "Monitor gamer IPS Full HD de 27\", 144Hz nativo, 1ms (MBR), HDR10, NVIDIA G-SYNC e AMD FreeSync.",
+      "features": [
+        "Tela IPS de 27 polegadas com resolução Full HD",
+        "Taxa de atualização nativa de 144Hz",
+        "Tempo de resposta de 1ms com MBR",
+        "Compatibilidade com HDR10",
+        "Suporte a NVIDIA G-SYNC e AMD FreeSync"
+      ],
+      "note": "Escolhi este modelo para ter uma tela gamer fluida, com boa fidelidade de cores para trabalhar, estudar e jogar.",
+      "image": "img/products/lg-ultragear-27g411b.png",
+      "amazon": "https://link.amazon/B031pJOCw",
+      "shopee": "",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B031pJOCw",
+          "type": "amazon"
+        }
+      ]
     },
     {
       "id": "headset-gamer",

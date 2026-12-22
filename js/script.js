@@ -33,14 +33,17 @@ function statusLabel(status) {
 
 function productCard(product) {
   return `
-    <article class="product-card">
+    <article class="product-card" tabindex="0" role="button" data-product-id="${product.id}" aria-label="Ver mais informações sobre ${product.name}">
       <div class="product-image">
         <img src="${product.image}" alt="${product.name}" loading="lazy" />
         <button class="favorite" type="button" aria-label="Favoritar ${product.name}" data-id="${product.id}">♡</button>
         ${statusLabel(product.status)}
       </div>
       <div class="product-body">
-        <div class="product-category">${product.category}</div>
+        <div class="product-meta-row">
+          <span class="product-category">${product.category}</span>
+          <button class="details-link" type="button" data-product-id="${product.id}">Mais informações</button>
+        </div>
         <h3>${product.name}</h3>
         <p>${product.description}</p>
         <div class="product-actions">
@@ -99,7 +102,8 @@ function bindFavorites() {
       button.classList.add("active");
       button.textContent = "♥";
     }
-    button.addEventListener("click", () => {
+    button.addEventListener("click", (event) => {
+      event.stopPropagation();
       const stored = JSON.parse(localStorage.getItem("devrha-favorites") || "[]");
       const exists = stored.includes(id);
       const next = exists ? stored.filter((item) => item !== id) : [...stored, id];
@@ -108,7 +112,66 @@ function bindFavorites() {
       button.textContent = exists ? "♡" : "♥";
     });
   });
+
+  document.querySelectorAll(".product-card, .details-link").forEach((element) => {
+    const open = (event) => {
+      if (event.target.closest("a, .favorite")) return;
+      if (event.currentTarget.classList.contains("details-link")) event.stopPropagation();
+      if (event.type === "keydown" && !["Enter", " "].includes(event.key)) return;
+      if (event.type === "keydown") event.preventDefault();
+      openProductModal(element.dataset.productId);
+    };
+    element.addEventListener("click", open);
+    element.addEventListener("keydown", open);
+  });
 }
+
+const productModal = document.querySelector("#productModal");
+const productModalContent = document.querySelector("#productModalContent");
+
+function storeButtons(product) {
+  return (product.stores || [
+    product.amazon && { name: "Amazon", url: product.amazon, type: "amazon" },
+    product.shopee && { name: "Shopee", url: product.shopee, type: "shopee" }
+  ].filter(Boolean)).map((store) => `
+    <a class="store-button ${store.type || ""}" href="${store.url}" target="_blank" rel="noreferrer">
+      Ver na ${store.name}
+    </a>
+  `).join("");
+}
+
+function openProductModal(productId) {
+  const product = products.find((item) => item.id === productId);
+  if (!product) return;
+
+  const features = product.features || [product.description];
+  productModalContent.innerHTML = `
+    <div class="product-modal-layout">
+      <div class="product-modal-visual">
+        <img src="${product.image}" alt="${product.name}" />
+        ${statusLabel(product.status)}
+      </div>
+      <div class="product-modal-copy">
+        <span class="product-category">${product.category}</span>
+        <h2 id="productModalTitle">${product.name}</h2>
+        <p class="product-modal-description">${product.description}</p>
+        <h3>Características</h3>
+        <ul class="product-features">
+          ${features.map((feature) => `<li>${feature}</li>`).join("")}
+        </ul>
+        ${product.note ? `<div class="product-note"><strong>Minha opinião</strong><p>${product.note}</p></div>` : ""}
+        <div class="product-modal-stores">${storeButtons(product)}</div>
+      </div>
+    </div>`;
+  productModal.showModal();
+  document.body.classList.add("modal-open");
+}
+
+document.querySelector(".product-modal-close").addEventListener("click", () => productModal.close());
+productModal.addEventListener("click", (event) => {
+  if (event.target === productModal) productModal.close();
+});
+productModal.addEventListener("close", () => document.body.classList.remove("modal-open"));
 
 async function init() {
   try {
