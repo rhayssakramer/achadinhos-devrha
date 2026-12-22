@@ -23,11 +23,13 @@ let searchTerm = "";
 
 const productGrid = document.querySelector("#productGrid");
 const wishlistGrid = document.querySelector("#wishlistGrid");
+const recommendationsGrid = document.querySelector("#recommendationsGrid");
 const categoryGrid = document.querySelector("#categoryGrid");
 
 function statusLabel(status) {
   if (status === "wishlist") return '<span class="status wishlist">♡ Wishlist</span>';
   if (status === "find") return '<span class="status find">★ Achadinho</span>';
+  if (status === "alternative") return '<span class="status alternative">✦ Também indico</span>';
   return '<span class="status">♥ Tenho e recomendo</span>';
 }
 
@@ -56,6 +58,7 @@ function productCard(product) {
 
 function renderProducts() {
   const filtered = products.filter((product) => {
+    if (product.status === "alternative") return false;
     const categoryMatch = activeCategory === "Todos" || product.category === activeCategory;
     const searchMatch = `${product.name} ${product.category} ${product.description}`
       .toLowerCase()
@@ -66,10 +69,15 @@ function renderProducts() {
     ? filtered.map(productCard).join("")
     : '<p class="empty-state">Nenhum produto encontrado nesta seleção.</p>';
 
-  wishlistGrid.innerHTML = products
-    .filter((product) => product.status === "wishlist")
-    .map(productCard)
-    .join("");
+  const wishlistProducts = products.filter((product) => product.status === "wishlist");
+  wishlistGrid.innerHTML = wishlistProducts.length
+    ? wishlistProducts.map(productCard).join("")
+    : '<p class="empty-state">Nenhum item na wishlist por enquanto.</p>';
+
+  const alternativeProducts = products.filter((product) => product.status === "alternative");
+  recommendationsGrid.innerHTML = alternativeProducts.length
+    ? alternativeProducts.map(productCard).join("")
+    : '<p class="empty-state">Novas alternativas serão adicionadas em breve.</p>';
   bindFavorites();
 }
 

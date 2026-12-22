@@ -19,36 +19,6 @@
   ],
   "products": [
     {
-      "id": "suporte-zinnia-nimbo",
-      "name": "Suporte Articulado Zinnia Nimbo 110",
-      "category": "Suportes",
-      "status": "owned",
-      "description": "Ajuste a altura e a posição do monitor para uma mesa mais organizada e confortável.",
-      "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
-      "id": "teclado-mecanico",
-      "name": "Teclado Mecânico Hot-Swap",
-      "category": "Teclados",
-      "status": "owned",
-      "description": "Switches confortáveis e uma experiência de digitação que pode personalizar.",
-      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
-      "id": "mouse-g305",
-      "name": "Mouse Logitech G305",
-      "category": "Mouses",
-      "status": "find",
-      "description": "Sem fio, leve e preciso. Uma opção prática para produtividade e jogos.",
-      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
       "id": "monitor-lg-ultragear-27g411b",
       "name": "LG UltraGear 27\" 144Hz 27G411B",
       "category": "Monitores",
@@ -74,26 +44,6 @@
       ]
     },
     {
-      "id": "headset-gamer",
-      "name": "Headset Sem Fio Gamer",
-      "category": "Áudio",
-      "status": "owned",
-      "description": "Som envolvente e conforto para longas sessões de estudo, trabalho ou gameplay.",
-      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
-      "id": "luminaria-led",
-      "name": "Luminária LED Ambience",
-      "category": "Iluminação",
-      "status": "find",
-      "description": "Iluminação indireta para deixar o ambiente mais aconchegante e tecnológico.",
-      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=85",
-      "amazon": "https://www.amazon.com.br/",
-      "shopee": "https://shopee.com.br/"
-    },
-    {
       "id": "organizador-desk",
       "name": "Organizador Minimalista de Mesa",
       "category": "Organização",
@@ -112,6 +62,33 @@
       "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=85",
       "amazon": "https://www.amazon.com.br/",
       "shopee": "https://shopee.com.br/"
+    },
+    {
+      "id": "lg-ultragear-27gs60f",
+      "name": "Monitor LG UltraGear 27\" 27GS60F-B",
+      "category": "Monitores",
+      "status": "alternative",
+      "description": "Monitor gamer IPS Full HD de 27\", com 180Hz, 1ms (GtG), HDR10 e alta cobertura de cores sRGB.",
+      "features": [
+        "Tela IPS de 27 polegadas com resolução Full HD",
+        "Taxa de atualização de 180Hz",
+        "Tempo de resposta de 1ms (GtG)",
+        "Suporte a NVIDIA G-SYNC e AMD FreeSync",
+        "Compatibilidade com HDR10",
+        "Cobertura de 99% do espaço sRGB",
+        "Entradas HDMI e DisplayPort"
+      ],
+      "note": "Não tenho este modelo, mas indico como opção semelhante ao meu monitor. Escolha para quem busca uma taxa de atualização maior: 180Hz em vez de 144Hz.",
+      "image": "img/products/lg-ultragear-27gs60f.png",
+      "amazon": "https://link.amazon/B09qVhSTq",
+      "shopee": "",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B09qVhSTq",
+          "type": "amazon"
+        }
+      ]
     }
   ]
 }
