@@ -377,6 +377,9 @@ button, input { font: inherit; }
 .store-button.secondary { background: transparent; border: 1px solid #9d70d2; color: #ece5f4; }
 .store-button.amazon::before { content: "a"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #ffb354; color: #3a2a16; font-family: Georgia, serif; }
 .store-button.shopee::before { content: "S"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #ff7657; color: white; font-size: 8px; }
+.store-button.kabum::before { content: "K"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #ff6500; color: white; font-size: 8px; font-weight: 700; }
+.store-button.pichau::before { content: "P"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #e60000; color: white; font-size: 8px; font-weight: 700; }
+.store-button.kalunga::before { content: "K"; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-right: 4px; border-radius: 50%; background: #135aa9; color: white; font-size: 8px; font-weight: 700; }
 
 body.modal-open { overflow: hidden; }
 .product-modal {

@@ -244,6 +244,370 @@
           "type": "shopee"
         }
       ]
+    },
+    {
+      "id": "redragon-invader-pro",
+      "name": "Mouse Sem Fio Redragon Invader Pro Branco",
+      "category": "Mouses",
+      "status": "owned",
+      "description": "Mouse gamer sem fio Redragon Invader Pro branco, com iluminação RGB, sensor de 10000 DPI e 8 botões.",
+      "features": [
+        "Conexão sem fio e também com cabo USB-C removível",
+        "Sensor de até 10000 DPI",
+        "8 botões programáveis",
+        "Iluminação RGB",
+        "Formato ambidestro e peso de 91 g"
+      ],
+      "image": "img/products/redragon-invader-pro.png",
+      "amazon": "https://link.amazon/B08UBsgpf",
+      "shopee": "https://s.shopee.com.br/6VQPd4eNrj",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B08UBsgpf",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/6VQPd4eNrj",
+          "type": "shopee"
+        },
+        {
+          "name": "KaBuM!",
+          "url": "https://www.kabum.com.br/produto/611255/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-branco-m719w-rgb-pro",
+          "type": "kabum"
+        }
+      ]
+    },
+    {
+      "id": "redragon-invader-pro-black",
+      "name": "Mouse Gamer Sem Fio Redragon Invader Pro Preto M719RGB-PRO",
+      "category": "Mouses",
+      "status": "alternative",
+      "description": "Mouse gamer híbrido Redragon Invader Pro preto, com conexão sem fio de 2.4GHz, cabo USB-C removível, sensor de 10000 DPI e 9 botões.",
+      "features": [
+        "Conexão sem fio 2.4GHz",
+        "Cabo Paracord USB-C removível",
+        "Sensor de até 10000 DPI",
+        "9 botões",
+        "Iluminação RGB"
+      ],
+      "image": "img/products/redragon-invader-pro-black.png",
+      "amazon": "https://link.amazon/B07iHD96B",
+      "shopee": "https://s.shopee.com.br/6VQPd4eNrj",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B07iHD96B",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/6VQPd4eNrj",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "base-monitor-mdf-52cm",
+      "name": "Base para Monitor MDF 52cm Ergonômico",
+      "category": "Suportes",
+      "status": "owned",
+      "description": "Base ergonômica em MDF para monitor, TV, notebook ou organização do espaço de trabalho.",
+      "features": [
+        "52 cm de comprimento",
+        "Estrutura em MDF",
+        "Apoio ergonômico para monitor, TV ou notebook",
+        "Ajuda a liberar espaço na mesa",
+        "Uso em home office, mesa gamer e escritório"
+      ],
+      "note": "Base que comprei para elevar o monitor, melhorar a ergonomia e aproveitar melhor o espaço da mesa.",
+      "image": "img/products/base-monitor-mdf-52cm.png",
+      "shopee": "https://s.shopee.com.br/3qPVNu9OVZ",
+      "stores": [
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/3qPVNu9OVZ",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "zinnia-nimbo-110-branco",
+      "name": "Suporte Articulado para Monitor Zinnia Nimbo 110 Branco",
+      "category": "Suportes",
+      "status": "owned",
+      "description": "Suporte articulado branco com pistão a gás para monitores de 13 a 32 polegadas.",
+      "features": [
+        "Compatível com monitores de 13 a 32 polegadas",
+        "Pistão a gás para ajuste de altura",
+        "Braço articulado para posicionamento flexível",
+        "Estrutura branca",
+        "Sistema compatível com padrão VESA"
+      ],
+      "image": "img/products/zinnia-nimbo-110.png",
+      "amazon": "https://link.amazon/B0cr2qufd",
+      "shopee": "https://s.shopee.com.br/8Ks1vtrKJw",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0cr2qufd",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/8Ks1vtrKJw",
+          "type": "shopee"
+        },
+        {
+          "name": "Pichau",
+          "url": "https://www.pichau.com.br/suporte-articulado-com-pistao-a-gas-para-monitor-zinnia-nimbo-110-13-pol-a-32-pol-branco-zno-znnbo110-wh01-v2",
+          "type": "pichau"
+        }
+      ]
+    },
+    {
+      "id": "zinnia-nimbo-110-preto",
+      "name": "Suporte Articulado Zinnia Nimbo 110 Preto",
+      "category": "Suportes",
+      "status": "alternative",
+      "description": "Suporte articulado preto com pistão a gás para monitores de 13 a 32 polegadas.",
+      "features": [
+        "Compatível com monitores de 13 a 32 polegadas",
+        "Pistão a gás para ajuste de altura",
+        "Braço articulado",
+        "Estrutura preta",
+        "Sistema compatível com padrão VESA"
+      ],
+      "image": "img/products/zinnia-nimbo-110-black.png",
+      "amazon": "https://link.amazon/B09vYyZGF",
+      "shopee": "https://s.shopee.com.br/50bZyvEvy1",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B09vYyZGF",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/50bZyvEvy1",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "zinnia-nimbo-210-branco",
+      "name": "Suporte Articulado Duplo Zinnia Nimbo 210 Branco",
+      "category": "Suportes",
+      "status": "alternative",
+      "description": "Suporte articulado duplo branco com pistão a gás para dois monitores de 13 a 32 polegadas.",
+      "features": [
+        "Suporta dois monitores de 13 a 32 polegadas",
+        "Pistão a gás para ajuste de altura",
+        "Braços articulados independentes",
+        "Estrutura branca",
+        "Sistema compatível com padrão VESA"
+      ],
+      "image": "img/products/zinnia-nimbo-210-white.png",
+      "amazon": "https://link.amazon/B0eOpD45s",
+      "shopee": "https://s.shopee.com.br/8Ks1x5WAKh",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0eOpD45s",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/8Ks1x5WAKh",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "zinnia-nimbo-210-preto",
+      "name": "Suporte Articulado Duplo Zinnia Nimbo 210 Preto",
+      "category": "Suportes",
+      "status": "alternative",
+      "description": "Suporte articulado duplo preto com pistão a gás para dois monitores de 13 a 32 polegadas.",
+      "features": [
+        "Suporta dois monitores de 13 a 32 polegadas",
+        "Pistão a gás para ajuste de altura",
+        "Braços articulados independentes",
+        "Estrutura preta",
+        "Sistema compatível com padrão VESA"
+      ],
+      "image": "img/products/zinnia-nimbo-210-black.png",
+      "amazon": "https://link.amazon/B0231EHMk",
+      "shopee": "https://s.shopee.com.br/AKd6Kn6DJE",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0231EHMk",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/AKd6Kn6DJE",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-spiral-lilas-pastel",
+      "name": "Mouse Pad Spiral Soothing Lilás Pastel 70x30cm",
+      "category": "Periféricos",
+      "status": "owned",
+      "description": "Mouse pad laminado sintético Spiral na cor lilás pastel, com 70x30cm para mesa e periféricos.",
+      "features": [
+        "Dimensões de 70x30cm",
+        "Superfície sintética laminada",
+        "Cor lilás pastel",
+        "Espaço para mouse e teclado",
+        "Modelo Soothing da Spiral"
+      ],
+      "image": "img/products/mouse-pad-spiral-lilas.png",
+      "kalunga": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-lilas-pastel-lsl7x3-spiral-pt-1-un/464422",
+      "stores": [
+        {
+          "name": "Kalunga",
+          "url": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-lilas-pastel-lsl7x3-spiral-pt-1-un/464422",
+          "type": "kalunga"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-spiral-verde-pastel",
+      "name": "Mouse Pad Spiral Soothing Verde Pastel 70x30cm",
+      "category": "Periféricos",
+      "status": "alternative",
+      "description": "Mouse pad laminado sintético Spiral na cor verde pastel, com 70x30cm para mesa e periféricos.",
+      "features": [
+        "Dimensões de 70x30cm",
+        "Superfície sintética laminada",
+        "Cor verde pastel",
+        "Espaço para mouse e teclado",
+        "Modelo Soothing da Spiral"
+      ],
+      "image": "img/products/mouse-pad-spiral-verde.png",
+      "kalunga": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-verde-pastel-lsv7x3-spiral-pt-1-un/464423",
+      "stores": [
+        {
+          "name": "Kalunga",
+          "url": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-verde-pastel-lsv7x3-spiral-pt-1-un/464423",
+          "type": "kalunga"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-spiral-rosa-pastel",
+      "name": "Mouse Pad Spiral Soothing Rosa Pastel 70x30cm",
+      "category": "Periféricos",
+      "status": "alternative",
+      "description": "Mouse pad laminado sintético Spiral na cor rosa pastel, com 70x30cm para mesa e periféricos.",
+      "features": [
+        "Dimensões de 70x30cm",
+        "Superfície sintética laminada",
+        "Cor rosa pastel",
+        "Espaço para mouse e teclado",
+        "Modelo Soothing da Spiral"
+      ],
+      "image": "img/products/mouse-pad-spiral-rosa.png",
+      "kalunga": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-rosa-pastel-lsr7x3-spiral-pt-1-un/464424",
+      "stores": [
+        {
+          "name": "Kalunga",
+          "url": "https://www.kalunga.com.br/prod/mouse-pad-70x30cm-laminado-sintetico-soothing-rosa-pastel-lsr7x3-spiral-pt-1-un/464424",
+          "type": "kalunga"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-logitech-studio-lilas",
+      "name": "Mouse Pad Desk Mat Logitech Studio Series Lilás",
+      "category": "Periféricos",
+      "status": "owned",
+      "description": "Mouse pad Desk Mat Logitech Studio Series lilás, grande, multifuncional e com base antiderrapante.",
+      "features": [
+        "Base antiderrapante",
+        "Superfície resistente a respingos",
+        "Formato grande e multifuncional",
+        "Cor lilás",
+        "Design da linha Logitech Studio Series"
+      ],
+      "image": "img/products/logitech-desk-mat-lilas.png",
+      "amazon": "https://link.amazon/B0eUfZDex",
+      "shopee": "https://s.shopee.com.br/AKd8F25TO2",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B0eUfZDex",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/AKd8F25TO2",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-logitech-studio-cinza",
+      "name": "Mouse Pad Desk Mat Logitech Studio Series Cinza",
+      "category": "Periféricos",
+      "status": "alternative",
+      "description": "Mouse pad Desk Mat Logitech Studio Series cinza, grande, multifuncional e com base antiderrapante.",
+      "features": [
+        "Base antiderrapante",
+        "Superfície resistente a respingos",
+        "Formato grande e multifuncional",
+        "Cor cinza",
+        "Design da linha Logitech Studio Series"
+      ],
+      "image": "img/products/logitech-desk-mat-cinza.png",
+      "amazon": "https://link.amazon/B030dSSqY",
+      "shopee": "https://s.shopee.com.br/1W1jirSgWN",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B030dSSqY",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/1W1jirSgWN",
+          "type": "shopee"
+        }
+      ]
+    },
+    {
+      "id": "mouse-pad-logitech-studio-rosa",
+      "name": "Mouse Pad Desk Mat Logitech Studio Series Rosa",
+      "category": "Periféricos",
+      "status": "alternative",
+      "description": "Mouse pad Desk Mat Logitech Studio Series rosa, grande, multifuncional e com base antiderrapante.",
+      "features": [
+        "Base antiderrapante",
+        "Superfície resistente a respingos",
+        "Formato grande e multifuncional",
+        "Cor rosa",
+        "Design da linha Logitech Studio Series"
+      ],
+      "image": "img/products/logitech-desk-mat-rosa.png",
+      "amazon": "https://link.amazon/B05DNdJAy",
+      "shopee": "https://s.shopee.com.br/3LTNuCir6T",
+      "stores": [
+        {
+          "name": "Amazon",
+          "url": "https://link.amazon/B05DNdJAy",
+          "type": "amazon"
+        },
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/3LTNuCir6T",
+          "type": "shopee"
+        }
+      ]
     }
   ]
 }

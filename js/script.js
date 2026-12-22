@@ -50,6 +50,7 @@ function productCard(product) {
         <div class="product-actions">
           ${product.amazon ? `<a class="store-button amazon" href="${product.amazon}" target="_blank" rel="noreferrer">Ver na Amazon</a>` : ""}
           ${product.shopee ? `<a class="store-button shopee ${product.amazon ? "secondary" : ""}" href="${product.shopee}" target="_blank" rel="noreferrer">Ver na Shopee</a>` : ""}
+          ${product.kalunga ? `<a class="store-button kalunga" href="${product.kalunga}" target="_blank" rel="noreferrer">Ver na Kalunga</a>` : ""}
         </div>
       </div>
     </article>`;
