@@ -680,6 +680,29 @@
           "type": "shopee"
         }
       ]
+    },
+    {
+      "id": "apoio-pulso-nuvem-branco",
+      "name": "Conjunto de Apoios para Pulso em Forma de Nuvem Branco",
+      "category": "Periféricos",
+      "status": "wishlist",
+      "description": "Conjunto mini e longo de apoios ergonômicos para mouse e teclado em formato de nuvem, na cor branca.",
+      "features": [
+        "Conjunto com apoio mini para mouse e apoio longo para teclado",
+        "Formato de nuvem",
+        "Espuma de memória",
+        "Revestimento em PU",
+        "Cor branca"
+      ],
+      "image": "img/products/apoio-pulso-nuvem-branco.png",
+      "shopee": "https://s.shopee.com.br/BSI3SQsdB",
+      "stores": [
+        {
+          "name": "Shopee",
+          "url": "https://s.shopee.com.br/BSI3SQsdB",
+          "type": "shopee"
+        }
+      ]
     }
   ]
 }
